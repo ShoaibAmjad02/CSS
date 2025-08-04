@@ -1,0 +1,10 @@
+
+div, h1, a {
+    display: flex;
+    justify-content: center;
+}
+
+a {
+    text-decoration: transparent;
+    font-size: 23px;
+}
